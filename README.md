@@ -5,7 +5,7 @@
 ## Usage
 
 ```
-docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/ansible-lint playbook.yml
+docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/ansible-lint:latest playbook.yml
 ```
 
 ## Tags

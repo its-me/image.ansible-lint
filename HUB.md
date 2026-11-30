@@ -9,7 +9,7 @@ Source: [github.com/its-me/image.ansible-lint](https://github.com/its-me/image.a
 ## Usage
 
 ```
-docker run --rm -v "$PWD:/work" -w /work ghcr.io/its-me/ansible-lint playbook.yml
+docker run --rm -v "$PWD:/work" -w /work 1tsme/ansible-lint:latest playbook.yml
 ```
 
 ## Tags
