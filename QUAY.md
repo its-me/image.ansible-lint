@@ -1,6 +1,6 @@
-# ansible-lint
+# ansible-lint container images
 
-[ansible-lint](https://github.com/ansible/ansible-lint) packaged as a multi-arch Docker image, built on the official `python:alpine` image with `git` and `openssh-client` included.
+[ansible-lint](https://github.com/ansible/ansible-lint), the linter for Ansible playbooks, roles and collections, packaged as a multi-arch container image. Built on the official `python:alpine` image with `git` and `openssh-client` included, and rebuilt for every upstream release.
 
 Source: [github.com/its-me/image.ansible-lint](https://github.com/its-me/image.ansible-lint)
 
@@ -13,9 +13,9 @@ docker run --rm -v "$PWD:/work" -w /work quay.io/itsme/ansible-lint:latest playb
 ## Tags
 
 | Tag | Description |
-|---|---|
+|-----|-------------|
 | `latest` | Latest ansible-lint release |
-| `X.Y.Z` | Specific ansible-lint version |
+| `<version>` | Specific ansible-lint release (e.g. `26.11.1`) |
 
 ## Platforms
 
@@ -23,9 +23,11 @@ docker run --rm -v "$PWD:/work" -w /work quay.io/itsme/ansible-lint:latest playb
 
 ## Registries
 
-- [GitHub Container Registry](https://ghcr.io/its-me/ansible-lint)
-- [Docker Hub](https://hub.docker.com/r/1tsme/ansible-lint)
-- [Quay.io](https://quay.io/repository/itsme/ansible-lint)
+| Registry | Image |
+|----------|-------|
+| GitHub Container Registry | [`ghcr.io/its-me/ansible-lint`](https://ghcr.io/its-me/ansible-lint) |
+| Docker Hub | [`1tsme/ansible-lint`](https://hub.docker.com/r/1tsme/ansible-lint) |
+| Quay.io | [`quay.io/itsme/ansible-lint`](https://quay.io/repository/itsme/ansible-lint) |
 
 ## License
 
