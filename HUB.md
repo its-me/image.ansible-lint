@@ -1,6 +1,13 @@
-<!-- ansible-lint container images: linter for Ansible playbooks, roles and collections -->
+<!-- DEPRECATED, use 1tsme/ansible:lint instead. ansible-lint container images -->
 
 # ansible-lint container images
+
+> **Deprecated.** These images are replaced by the `lint` tags of the [ansible image](https://github.com/its-me/image.ansible), which follow the same ansible-lint releases on top of the project's ansible-core image. Please switch to them:
+>
+> | Here | Use instead |
+> |------|-------------|
+> | `latest` | [`1tsme/ansible:lint`](https://hub.docker.com/r/1tsme/ansible) |
+> | `<version>` (e.g. `26.11.1`) | `1tsme/ansible:lint-<version>` (e.g. `lint-26.11.1`) |
 
 [ansible-lint](https://github.com/ansible/ansible-lint), the linter for Ansible playbooks, roles and collections, packaged as a multi-arch container image. Built on the official `python:alpine` image with `git` and `openssh-client` included, and rebuilt for every upstream release.
 

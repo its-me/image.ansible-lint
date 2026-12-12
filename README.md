@@ -1,5 +1,13 @@
 # ansible-lint container images
 
+> [!WARNING]
+> **Deprecated.** These images are replaced by the `lint` tags of the [ansible image](https://github.com/its-me/image.ansible), which follow the same ansible-lint releases on top of the project's ansible-core image. Please switch to them:
+>
+> | Here | Use instead |
+> |------|-------------|
+> | `latest` | [`ghcr.io/its-me/ansible:lint`](https://ghcr.io/its-me/ansible) |
+> | `<version>` (e.g. `26.11.1`) | `ghcr.io/its-me/ansible:lint-<version>` (e.g. `lint-26.11.1`) |
+
 [ansible-lint](https://github.com/ansible/ansible-lint), the linter for Ansible playbooks, roles and collections, packaged as a multi-arch container image. Built on the official `python:alpine` image with `git` and `openssh-client` included, and rebuilt for every upstream release.
 
 ## Usage
